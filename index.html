@@ -5,238 +5,709 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Himani Kumari | Portfolio</title>
+    <meta name="description" content="Himani Kumari - B.Tech Computer Science Engineering student, aspiring software developer.">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body>
 
-    <header>
-        <nav class="navbar">
-            <a href="#home" class="logo">Himani<span>.</span></a>
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">HIMANI<span>.</span></a>
 
-            <button class="menu-btn" id="menu-btn">☰</button>
+        <button class="menu-btn" id="menu-btn" aria-label="Open navigation">☰</button>
 
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#internships">Internships</a></li>
-                <li><a href="#certifications">Certificates</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#internships">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
 
-    <main>
-        <section class="hero" id="home">
-            <div class="hero-content">
-                <p class="intro">HELLO, I'M</p>
-                <h1>Himani <span>Kumari</span></h1>
-                <h2>B.Tech Computer Science Engineering Student</h2>
-                <p class="hero-text">
-                    Aspiring Software Developer | Web Development Enthusiast |
-                    Always Ready to Learn
-                </p>
+        <a href="resume.pdf" class="nav-resume" download>
+            <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+    </nav>
+</header>
 
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn">View My Projects</a>
-                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+<main>
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="intro">B.TECH CSE (2023–2027) &nbsp; / &nbsp; GOVERNMENT ENGINEERING COLLEGE, SHEIKHPURA</p>
+
+            <h1>Hi, I'm Himani <span>Kumari.</span></h1>
+
+            <h2>B.Tech CSE Student | Aspiring Software Developer</h2>
+
+            <p class="focus-line">
+                Focus: <span>Programming, Web Development & Software Technologies</span>
+            </p>
+
+            <p class="hero-text">
+                I am a Computer Science Engineering student passionate about
+                software development, web technologies and learning new skills.
+                I enjoy building practical projects and improving my technical knowledge.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="resume.pdf" class="btn btn-outline" download>
+                    <i class="fa-regular fa-file-pdf"></i> Download Resume
+                </a>
+                <a href="#contact" class="btn btn-dark">Contact Me <i class="fa-solid fa-arrow-down-right-from-square"></i></a>
+            </div>
+
+            <div class="social-links">
+                <span>Connect:</span>
+                <a href="https://www.linkedin.com/in/himani-kumari-7047a83b2/" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="https://github.com/himani-kumari-2006" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="mailto:YOUR_EMAIL@example.com">
+                    <i class="fa-regular fa-envelope"></i> Email
+                </a>
+            </div>
+        </div>
+
+        <div class="profile-panel">
+            <div class="profile-top">
+                <span>profile.ts</span>
+                <span>B.Tech CSE · 2023–2027</span>
+            </div>
+
+            <div class="profile-image-wrap">
+                <img src="profile.jpg.jpeg" alt="Himani Kumari" class="profile-photo">
+                <div class="profile-overlay">
+                    <div>
+                        <strong>Himani Kumari</strong>
+                        <p><i class="fa-solid fa-location-dot"></i> Bihar, India</p>
+                    </div>
+                    <div class="cgpa-display">
+                        <small>CGPA</small>
+                        <strong>7.27/10</strong>
+                    </div>
                 </div>
             </div>
 
-            <div class="hero-image">
-                <img src="profile.jpg.jpeg"alt="Himani Kumari"
-                class="profile-photo">
+            <div class="profile-stack">
+                <span>stack</span>
+                <strong>C · C++ · Java · Python · JavaScript</strong>
+                <span>web</span>
+                <strong>HTML · CSS · API</strong>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section class="section" id="about">
-            <p class="section-subtitle">GET TO KNOW ME</p>
-            <h2 class="section-title">About Me</h2>
+    <!-- STATS -->
+    <section class="stats-section">
+        <div class="stat-card">
+            <h2>7.27<span>/10</span></h2>
+            <p>Current B.Tech CGPA</p>
+        </div>
+        <div class="stat-card">
+            <h2>05</h2>
+            <p>Internships & Training Areas</p>
+        </div>
+        <div class="stat-card">
+            <h2>09</h2>
+            <p>NPTEL & Cisco Certificates</p>
+        </div>
+        <div class="stat-card">
+            <h2>02</h2>
+            <p>Featured Projects</p>
+        </div>
+    </section>
 
-            <div class="about-card">
-                <p>
-                    I am Himani Kumari, a Computer Science Engineering student
-                    at Government Engineering College, Sheikhpura.
-                    I have knowledge of C, C++, Java, Python, HTML, CSS and
-                    JavaScript.
-                </p>
-                <p>
-                    I have worked on academic projects and completed internships
-                    in web development, Python programming, full stack development,
-                    cybersecurity and software development.
-                </p>
-                <p>
-                    I am a quick learner who enjoys problem-solving, learning
-                    new technologies and working on practical projects.
-                    My goal is to build a career in the software development field.
-                </p>
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+        <div class="section-heading">
+            <p class="section-number">01. ABOUT</p>
+            <h2>Building a strong engineering foundation.</h2>
+            <p class="section-description">
+                A Computer Science student focused on software development and web technologies.
+            </p>
+        </div>
+
+        <div class="about-content">
+            <p>
+                I am pursuing a Bachelor of Technology in Computer Science and
+                Engineering at Government Engineering College, Sheikhpura,
+                with a current CGPA of 7.27/10.
+            </p>
+            <p>
+                My technical knowledge includes C, C++, Java, Python, HTML,
+                CSS and JavaScript. I am interested in programming, web
+                development, software development and cybersecurity.
+            </p>
+            <p>
+                Through internships, training and academic projects, I am
+                continuously improving my technical skills and practical
+                problem-solving abilities.
+            </p>
+
+            <div class="about-details">
+                <div>
+                    <small>Academic Program</small>
+                    <strong>B.Tech Computer Science Engineering</strong>
+                    <span>Government Engineering College, Sheikhpura</span>
+                </div>
+                <div>
+                    <small>Academic Standing</small>
+                    <strong>CGPA 7.27 / 10</strong>
+                    <span>Batch of 2023–2027</span>
+                </div>
+                <div>
+                    <small>Core Focus Areas</small>
+                    <strong>Software Development & Web Technologies</strong>
+                    <span>Programming, Web Development, Cybersecurity</span>
+                </div>
+                <div>
+                    <small>Base Location</small>
+                    <strong>Bihar, India</strong>
+                    <span>Computer Science Engineering Student</span>
+                </div>
             </div>
-        </section>
 
-        <section class="section" id="education">
-            <p class="section-subtitle">MY ACADEMIC BACKGROUND</p>
-            <h2 class="section-title">Education</h2>
+            <div class="about-buttons">
+                <a href="resume.pdf" class="btn" download><i class="fa-solid fa-download"></i> Download Resume</a>
+                <a href="https://www.linkedin.com/in/himani-kumari-7047a83b2/" class="btn btn-dark" target="_blank" rel="noopener noreferrer">LinkedIn Profile ↗</a>
+                <a href="https://github.com/himani-kumari-2006" class="btn btn-dark" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+            </div>
+        </div>
+    </section>
 
-            <div class="info-card">
-                <h3>Bachelor of Technology (B.Tech)</h3>
-                <p>Computer Science Engineering</p>
-                <p>Government Engineering College, Sheikhpura</p>
-                <p>Expected Graduation: 2027</p>
-                <span class="highlight">CGPA: 7.27/10</span>
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+        <p class="section-number">02. TECHNICAL SKILLS</p>
+        <h2 class="section-title">Languages, web stack, and core foundations.</h2>
+        <p class="section-description">
+            Technologies and tools I have studied and used in my learning and projects.
+        </p>
+
+        <div class="skills-category-grid">
+            <div class="skill-category">
+                <span class="category-number">01</span>
+                <div class="category-icon"><i class="fa-solid fa-code"></i></div>
+                <h3>Programming</h3>
+                <p>Programming languages and object-oriented concepts</p>
+                <div class="skill-items">
+                    <span>C</span><span>C++</span><span>Python</span><span>Java</span>
+                </div>
+                <small>4 competencies</small>
             </div>
 
-            <div class="info-card">
-                <h3>Class 12th</h3>
-                <p>Bihar School Examination Board</p>
-                <p>Year: 2023 | Percentage: 61%</p>
+            <div class="skill-category">
+                <span class="category-number">02</span>
+                <div class="category-icon"><i class="fa-solid fa-globe"></i></div>
+                <h3>Web Technologies</h3>
+                <p>Frontend development and web functionality</p>
+                <div class="skill-items">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>API Integration</span>
+                </div>
+                <small>4 competencies</small>
             </div>
 
-            <div class="info-card">
-                <h3>Class 10th</h3>
-                <p>Bihar School Examination Board</p>
-                <p>Year: 2021 | Percentage: 69%</p>
+            <div class="skill-category">
+                <span class="category-number">03</span>
+                <div class="category-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>Technology Areas</h3>
+                <p>Areas explored through courses and training</p>
+                <div class="skill-items">
+                    <span>Cybersecurity</span><span>Full Stack Development</span><span>Software Development</span>
+                </div>
+                <small>3 learning areas</small>
             </div>
-        </section>
 
-        <section class="section" id="skills">
-            <p class="section-subtitle">WHAT I KNOW</p>
-            <h2 class="section-title">Technical Skills</h2>
-
-            <div class="skills-grid">
-                <div class="skill-card">C</div>
-                <div class="skill-card">C++</div>
-                <div class="skill-card">Java</div>
-                <div class="skill-card">Python</div>
-                <div class="skill-card">HTML</div>
-                <div class="skill-card">CSS</div>
-                <div class="skill-card">JavaScript</div>
-                <div class="skill-card">API Integration</div>
+            <div class="skill-category">
+                <span class="category-number">04</span>
+                <div class="category-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                <h3>Tools</h3>
+                <p>Development tools and workflow</p>
+                <div class="skill-items">
+                    <span>VS Code</span><span>Git</span><span>GitHub</span>
+                </div>
+                <small>3 tools</small>
             </div>
-        </section>
 
-        <section class="section" id="projects">
-            <p class="section-subtitle">MY WORK</p>
-            <h2 class="section-title">Projects</h2>
+            <div class="skill-category core-category">
+                <span class="category-number">05</span>
+                <div class="category-icon"><i class="fa-solid fa-microchip"></i></div>
+                <h3>Core Computer Science</h3>
+                <p>Academic computer science foundations</p>
+                <div class="skill-items">
+                    <span>OOP</span><span>Data Structures</span><span>Operating Systems</span><span>Computer Networks</span><span>DBMS</span>
+                </div>
+                <small>5 subjects</small>
+            </div>
+        </div>
+    </section>
 
-            <div class="card-grid">
-                <div class="project-card">
-                    <div class="project-icon">🎓</div>
+    <!-- EDUCATION -->
+    <section class="section education-section" id="education">
+        <p class="section-number">03. EDUCATION</p>
+        <h2 class="section-title">Academic timeline.</h2>
+        <p class="section-description">My academic journey and educational background.</p>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div class="timeline-card">
+                    <span class="timeline-date">2023 – 2027</span>
+                    <span class="timeline-status">Pursuing</span>
+                    <h3>B.Tech in Computer Science and Engineering</h3>
+                    <p>Government Engineering College, Sheikhpura</p>
+                    <div class="timeline-result"><span>Current CGPA</span><strong>7.27 / 10</strong></div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"><i class="fa-solid fa-book-open"></i></div>
+                <div class="timeline-card">
+                    <span class="timeline-date">2023</span>
+                    <span class="timeline-status">Completed</span>
+                    <h3>Intermediate (12th)</h3>
+                    <p>Bihar School Examination Board</p>
+                    <div class="timeline-result"><span>Percentage</span><strong>61%</strong></div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+                <div class="timeline-card">
+                    <span class="timeline-date">2021</span>
+                    <span class="timeline-status">Completed</span>
+                    <h3>Matriculation (10th)</h3>
+                    <p>Bihar School Examination Board</p>
+                    <div class="timeline-result"><span>Percentage</span><strong>69%</strong></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="internships">
+        <p class="section-number">04. INTERNSHIP & TRAINING</p>
+        <h2 class="section-title">Practical industry exposure.</h2>
+        <p class="section-description">Internship and training experiences in different technology areas.</p>
+
+        <div class="experience-list">
+
+            <div class="experience-card">
+                <div class="experience-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                <div class="experience-info">
+                    <span class="experience-type">Internship</span>
+                    <h3>Web Development Intern</h3>
+                    <h4>EzyIntern</h4>
+                    <p>Completed a Web Development internship.</p>
+                </div>
+                <a href="certificates/ezyintern.pdf" target="_blank" rel="noopener noreferrer" class="view-link">View Certificate ↗</a>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-icon"><i class="fa-solid fa-code"></i></div>
+                <div class="experience-info">
+                    <span class="experience-type">Internship</span>
+                    <h3>Full Stack Development</h3>
+                    <h4>Edulogy</h4>
+                    <p>Completed Full Stack Web Development internship training.</p>
+                </div>
+                <a href="certificates/edulogy-full-stack.pdf" target="_blank" rel="noopener noreferrer" class="view-link">View Certificate ↗</a>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-icon"><i class="fa-brands fa-python"></i></div>
+                <div class="experience-info">
+                    <span class="experience-type">Training</span>
+                    <h3>Python Programming</h3>
+                    <h4>Edulogy</h4>
+                    <p>Python programming training.</p>
+                </div>
+                <a class="view-link" href="certificates/edulogy-python.jpg" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <div class="experience-info">
+                    <span class="experience-type">Internship</span>
+                    <h3>Cyber Security</h3>
+                    <h4>Edulogy</h4>
+                    <p>Successfully completed Cyber Security internship.</p>
+                </div>
+                <a class="view-link" href="certificates/edulogy-cyber-security.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-icon"><i class="fa-solid fa-desktop"></i></div>
+                <div class="experience-info">
+                   <span class="experience-type">Internship</span>
+                   <h3>Software Development</h3>
+                   <h4>CODTECH IT Solutions</h4>
+                   <p>Successfully completed Software Development internship.</p> 
+                </div>
+              <a class="view-link" href="certificates/codetech-software-development.jpeg" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>  
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+        <p class="section-number">05. SELECTED PROJECTS</p>
+        <h2 class="section-title">Featured software & web builds.</h2>
+        <p class="section-description">Academic and personal projects developed while learning web technologies.</p>
+
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-preview">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>WEB APPLICATION</span>
+                </div>
+                <div class="project-content">
+                    <span class="project-label">01 / Academic Project</span>
                     <h3>Student Management System</h3>
-                    <p>
-                        A web-based project designed to organize and manage
-                        student information.
-                    </p>
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
+                    <p>A web-based application designed to organize and manage student information.</p>
+                    <div class="project-tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/himani-kumari-2006" target="_blank" rel="noopener noreferrer"> <i class="fa-brands fa-github"></i> GitHub Profile</a>
                     </div>
                 </div>
+            </div>
 
-                <div class="project-card">
-                    <div class="project-icon">📝</div>
+            <div class="project-card">
+                <div class="project-preview">
+                    <i class="fa-solid fa-circle-question"></i>
+                    <span>QUIZ APPLICATION</span>
+                </div>
+                <div class="project-content">
+                    <span class="project-label">02 / Academic Project</span>
                     <h3>Quiz Scoring Management System</h3>
-                    <p>
-                        A quiz-related project using API integration to support
-                        quiz functionality and scoring.
-                    </p>
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                        <span>API</span>
+                    <p>A quiz application concept with API integration, quiz functionality and score tracking.</p>
+                    <div class="project-tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/himani-kumari-2006" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub Profile</a>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section class="section" id="internships">
-            <p class="section-subtitle">PRACTICAL EXPERIENCE</p>
-            <h2 class="section-title">Internships</h2>
+    <!-- CERTIFICATIONS -->
+    <section class="section" id="certifications">
+        <p class="section-number">06. CERTIFICATIONS</p>
+        <h2 class="section-title">Verified credentials & coursework.</h2>
+        <p class="section-description">Courses and certificates completed through NPTEL and Cisco Networking Academy.</p>
 
-            <div class="info-card">
-                <h3>EzyIntern</h3>
-                <p>Web Development Internship</p>
+
+<div class="certificate-filters">
+    <button class="filter-btn active" data-filter="all">All (21)</button>
+    <button class="filter-btn" data-filter="nptel">NPTEL (2)</button>
+    <button class="filter-btn" data-filter="cisco">Cisco (7)</button>
+    <button class="filter-btn" data-filter="training">Training (10)</button>
+    <button class="filter-btn" data-filter="nism">NISM (2)</button>
+</div>
+
+
+        <div class="certificate-grid">
+
+            <div class="certificate-card" data-category="nptel">
+                <span class="certificate-provider">NPTEL</span>
+                <div class="certificate-icon"><i class="fa-solid fa-book-open"></i></div>
+                <h3>Soft Skill Development</h3>
+                <p>Score: 75%</p>
+                <a href="certificates/nptel-soft.pdf" target="_blank" rel="noopener noreferrer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
             </div>
 
-            <div class="info-card">
-                <h3>Edulogy</h3>
-                <p>Python Programming Internship</p>
-                <p>Full Stack Development Internship</p>
-                <p>Cyber Security Internship</p>
+            <div class="certificate-card" data-category="nptel">
+                <span class="certificate-provider">NPTEL</span>
+                <div class="certificate-icon"><i class="fa-solid fa-language"></i></div>
+                <h3>Learning English in Hindi</h3>
+                <p>Score: 75%</p>
+                <a href="certificates/nptel-english.pdf" target="_blank" rel="noopener noreferrer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
             </div>
 
-            <div class="info-card">
-                <h3>CODTECH</h3>
-                <p>Software Development Internship</p>
+            <div class="certificate-card" data-category="cisco">
+                <span class="certificate-provider">CISCO</span>
+                <div class="certificate-icon"><i class="fa-solid fa-code"></i></div>
+                <h3>Python Essentials 1</h3>
+                <p>Python Programming</p>
+                <a href="certificates/python-essentials-1.pdf" target="_blank" rel="noopener noreferrer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
             </div>
-        </section>
 
-        <section class="section" id="certifications">
-            <p class="section-subtitle">MY ACHIEVEMENTS</p>
-            <h2 class="section-title">Certifications</h2>
+            <div class="certificate-card" data-category="cisco">
+                <span class="certificate-provider">CISCO</span>
+                <div class="certificate-icon"><i class="fa-solid fa-code"></i></div>
+                <h3>Python Essentials 2</h3>
+                <p>Python Programming</p>
+                <a href="certificates/python-essentials-2.pdf" target="_blank" rel="noopener noreferrer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
 
-            <div class="card-grid">
-                <div class="certificate-card">
-                    <h3>NPTEL</h3>
-                    <ul>
-                        <li>Soft Skills Development – 75%</li>
-                        <li>Learning English in Hindi – 75%</li>
-                    </ul>
+            <div class="certificate-card" data-category="cisco">
+                <span class="certificate-provider">CISCO</span>
+                <div class="certificate-icon"><i class="fa-solid fa-network-wired"></i></div>
+                <h3>CCNA: Introduction to Networks</h3>
+                <p>Networking</p>
+                <a href="certificates/ccna-introduction.pdf" target="_blank" rel="noopener noreferrer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+            <div class="certificate-card" data-category="cisco">
+                <span class="certificate-provider">CISCO</span>
+                <div class="certificate-icon"><i class="fa-solid fa-network-wired"></i></div>
+                <h3>CCNA: Switching, Routing and Wireless Essentials</h3>
+                <p>Networking</p>
+                <a href="certificates/ccna-switching.pdf" target="_blank" rel="noopener noreferrer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+            <div class="certificate-card" data-category="cisco">
+                <span class="certificate-provider">CISCO</span>
+                <div class="certificate-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>Cybersecurity Essentials</h3>
+                <p>Cybersecurity</p>
+                <a href="certificates/cybersecurity-essential.pdf" target="_blank" rel="noopener noreferrer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+            <div class="certificate-card" data-category="cisco">
+                <span class="certificate-provider">CISCO</span>
+                <div class="certificate-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <h3>Introduction to Data Science</h3>
+                <p>Data Science</p>
+                <a href="certificates/data-science.pdf" target="_blank" rel="noopener noreferrer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+            <div class="certificate-card" data-category="cisco">
+                <span class="certificate-provider">CISCO</span>
+                <div class="certificate-icon"><i class="fa-solid fa-robot"></i></div>
+                <h3>Introduction to Modern AI</h3>
+                <p>Artificial Intelligence</p>
+                <a href="certificates/modern-ai.pdf" target="_blank" rel="noopener noreferrer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+<!-- EDULOGY PYTHON -->
+<div class="certificate-card" data-category="training">
+    <span class="certificate-provider">EDULOGY</span>
+    <div class="certificate-icon"><i class="fa-brands fa-python"></i></div>
+    <h3>Python Programming</h3>
+    <p>Python Training</p>
+    <a href="certificates/edulogy-python.jpg" target="_blank">View Certificate ↗</a>
+</div>
+
+<!-- EDULOGY CYBER SECURITY -->
+<div class="certificate-card" data-category="training">
+    <span class="certificate-provider">EDULOGY</span>
+    <div class="certificate-icon"><i class="fa-solid fa-shield-halved"></i></div>
+    <h3>Cyber Security</h3>
+    <p>Cyber Security</p>
+    <a href="certificates/edulogy-cyber-security.pdf" target="_blank">View Certificate ↗</a>
+</div>
+
+<!-- EDULOGY FULL STACK -->
+<div class="certificate-card" data-category="training">
+    <span class="certificate-provider">EDULOGY</span>
+    <div class="certificate-icon"><i class="fa-solid fa-code"></i></div>
+    <h3>Full Stack Web Development</h3>
+    <p>Web Development</p>
+    <a href="certificates/edulogy-full-stack.pdf" target="_blank">View Certificate ↗</a>
+</div>
+
+<!-- CODTECH -->
+<div class="certificate-card" data-category="training">
+    <span class="certificate-provider">CODTECH</span>
+    <div class="certificate-icon"><i class="fa-solid fa-laptop-code"></i></div>
+    <h3>Software Development</h3>
+    <p>Software Development</p>
+    <a href="certificates/codetech-software-development.jpeg" target="_blank">View Certificate ↗</a>
+</div>
+
+<!-- EZYINTERN -->
+<div class="certificate-card" data-category="training">
+    <span class="certificate-provider">EZYINTERN</span>
+    <div class="certificate-icon"><i class="fa-solid fa-globe"></i></div>
+    <h3>Web Development</h3>
+    <p>Web Development</p>
+    <a href="certificates/ezyintern.pdf" target="_blank">View Certificate ↗</a>
+</div>
+
+<!-- NISM -->
+<div class="certificate-card" data-category="nism">
+    <span class="certificate-provider">NISM</span>
+    <div class="certificate-icon"><i class="fa-solid fa-certificate"></i></div>
+    <h3>NISM Certificate</h3>
+    <p>Professional Certification</p>
+    <a href="certificates/NISM.pdf" target="_blank">View Certificate ↗</a>
+</div>
+
+<div class="certificate-card" data-category="nism">
+    <span class="certificate-provider">NISM</span>
+    <div class="certificate-icon"><i class="fa-solid fa-award"></i></div>
+    <h3>NISM 2 Certificate</h3>
+    <p>Professional Certification</p>
+    <a href="certificates/NISM%202.pdf" target="_blank">View Certificate ↗</a>
+</div>
+
+<!-- EXTRA TECHNICAL TRAINING -->
+<div class="certificate-card" data-category="training">
+    <span class="certificate-provider">TECHNICAL TRAINING</span>
+    <div class="certificate-icon"><i class="fa-solid fa-database"></i></div>
+    <h3>PHP and MySQL</h3>
+    <p>Technical Training</p>
+    <a href="certificates/PHP%20and%20MySQL.pdf" target="_blank">View Certificate ↗</a>
+</div>
+
+<div class="certificate-card" data-category="training">
+    <span class="certificate-provider">TECHNICAL TRAINING</span>
+    <div class="certificate-icon"><i class="fa-brands fa-python"></i></div>
+    <h3>Python for Automation</h3>
+    <p>Python Training</p>
+    <a href="certificates/Python%20for%20automaton.pdf" target="_blank">View Certificate ↗</a>
+</div>
+
+<div class="certificate-card" data-category="training">
+    <span class="certificate-provider">TECHNICAL TRAINING</span>
+    <div class="certificate-icon"><i class="fa-brands fa-python"></i></div>
+    <h3>Python for ML</h3>
+    <p>Machine Learning</p>
+    <a href="certificates/python%20for%20ml%20.pdf" target="_blank">View Certificate ↗</a>
+</div>
+
+<div class="certificate-card" data-category="training">
+    <span class="certificate-provider">TECHNICAL TRAINING</span>
+    <div class="certificate-icon"><i class="fa-brands fa-python"></i></div>
+    <h3>Python 3.4.3</h3>
+    <p>Python Programming</p>
+    <a href="certificates/Python3.4.3.pdf" target="_blank">View Certificate ↗</a>
+</div>
+
+<div class="certificate-card" data-category="training">
+    <span class="certificate-provider">TECHNICAL TRAINING</span>
+    <div class="certificate-icon"><i class="fa-solid fa-database"></i></div>
+    <h3>RDBMS PostgreSQL</h3>
+    <p>Database Training</p>
+    <a href="certificates/RDBMS%20PostgreSQL.pdf" target="_blank">View Certificate ↗</a>
+</div>
+
+        </div>
+    </section>
+
+    
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+
+    <p class="section-number">07. CONTACT</p>
+    <h2 class="section-title">Let's connect.</h2>
+    <p class="section-description">
+        Reach out directly regarding software development internships,
+        web projects, or placement opportunities.
+    </p>
+
+    <div class="contact-grid">
+
+        <!-- LEFT SIDE -->
+        <div class="contact-info">
+
+            <div class="contact-card">
+                <div>
+                    <small>Email</small>
+                    <strong>himanikumaribgs112006@gmail.com</strong>
+                    <div class="contact-actions">
+                        <a class="btn" href="mailto:himanikumaribgs112006@gmail.com">
+                            <i class="fa-regular fa-envelope"></i> Send Email
+                        </a>
+                        <button type="button" class="copy-email-btn" id="copy-email">
+                            <i class="fa-regular fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <small>Location</small>
+                    <strong>Begusarai, Bihar, India</strong>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <div>
+                    <small>Social Profiles</small>
+                    <div class="contact-socials">
+                        <a href="https://www.linkedin.com/in/himani-kumari-7047a83b2/"
+                           target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-linkedin"></i> LinkedIn ↗
+                        </a>
+
+                        <a href="https://github.com/himani-kumari-2006"
+                           target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-github"></i> GitHub ↗
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="contact-message">
+
+            <h3>Send a message</h3>
+            <p>All fields are required. You can also reach me directly via email.</p>
+
+            <form id="contact-form">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="visitor-name">Your Name</label>
+                        <input type="text" id="visitor-name"
+                               placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="visitor-email">Email Address</label>
+                        <input type="email" id="visitor-email"
+                               placeholder="you@example.com" required>
+                    </div>
                 </div>
 
-                <div class="certificate-card">
-                    <h3>Cisco Networking Academy</h3>
-                    <ul>
-                        <li>Python Essentials 1</li>
-                        <li>Python Essentials 2</li>
-                        <li>CCNA: Introduction to Networks</li>
-                        <li>CCNA: Switching, Routing, and Wireless Essentials</li>
-                        <li>Cybersecurity Essentials</li>
-                        <li>Introduction to Data Science</li>
-                        <li>Introduction to Modern AI</li>
-                    </ul>
+                <div class="form-group">
+                    <label for="visitor-message">Message</label>
+                    <textarea id="visitor-message"
+                              placeholder="Share details about a role, internship, or project collaboration..."
+                              required></textarea>
                 </div>
-            </div>
-        </section>
 
-        <section class="section contact-section" id="contact">
-            <p class="section-subtitle">LET'S CONNECT</p>
-            <h2 class="section-title">Contact Me</h2>
-            <p>Thank you for visiting my portfolio. Feel free to connect with me.</p>
+                <button type="submit" class="btn send-message-btn">
+                    <i class="fa-regular fa-paper-plane"></i>
+                    Send Message
+                </button>
 
-            <div class="contact-details">
-              <p>Email: <a href="mailto:himanikumaribgs112006@gmail.com">himanikumaribgs112006@gmail.com</a></p>  
-                <p>Location: Bihar, India</p>
-             
-<p>
-    <p>
-    GitHub:
-    <a href="https://github.com/himani-kumari-2006"
-       target="_blank" rel="noopener noreferrer">
-       Visit My GitHub
-    </a>
-</p>
-<p>
-    LinkedIn:
-    <a href="https://www.linkedin.com/in/himani-kumari-7047a83b2/"
-       target="_blank" rel="noopener noreferrer">
-       Visit My LinkedIn
-    </a>
-</p>
-   
-            </div>
-        </section>
-    </main>
+            </form>
+        </div>
 
-    <footer>
-        <p>© <span id="year"></span> Himani Kumari. All Rights Reserved.</p>
-    </footer>
+    </div>
+</section>
 
-    <script src="script.js"></script>
+
+</main>
+
+<footer>
+    <p>© <span id="year"></span> Himani Kumari. All Rights Reserved.</p>
+    <p>Designed & Built with HTML, CSS and JavaScript.</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
